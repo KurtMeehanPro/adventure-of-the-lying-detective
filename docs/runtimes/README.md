@@ -1,5 +1,7 @@
 # XLM-Roberta training runtime comparisons
 
+[Read a snapshot of this markdown file in PDF format.](README-2026-11-28.pdf) It looks so much better!
+
 <br>
 
 ## Background
