@@ -50,6 +50,7 @@ Kaggle reports only overall accuracy and does not provide the test labels needed
 - **Project README** — The project's top-level README, the document you're reading right now.
 - [Model evaluations](docs/evaluations/README.md) — Compares XLM-RoBERTa base and large using validation accuracy, per-class metrics, confusion matrices, and precision-recall curves.
 - [Training runtime comparisons](docs/runtimes/README.md) — Compares training performance across hardware, model sizes, batch sizes, padding strategies, and software environments.
+- [Training Runtime Comparisons (PDF)](docs/runtimes/README-2026-11-28.pdf) — Print-friendly snapshot. Compares training performance across hardware, model sizes, batch sizes, padding strategies, and software environments.
 - [Leaderboard models and dataset leakage](docs/investigations/leaderboard-models-and-dataset-leakage.md) — Discusses the use of larger models and previously fine-tuned checkpoints, including the dataset overlap that could introduce leakage.
 - [MPS memory investigation](docs/investigations/mps-memory.md) — Documents the MPS memory issue encountered during training and the changes that made training successful.
 
